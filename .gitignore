@@ -1,0 +1,6 @@
+node_modules/
+server/nexus-data.json
+public/uploads/*
+!public/uploads/.gitkeep
+.env
+*.log
